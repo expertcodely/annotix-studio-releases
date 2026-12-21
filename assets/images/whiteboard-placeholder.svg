@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" fill="none">
+  <rect width="960" height="540" rx="16" fill="#0F172A"/>
+  <rect x="24" y="24" width="912" height="492" rx="12" fill="#F8FAFC"/>
+  <path d="M24 96H936M24 168H936M24 240H936M24 312H936M24 384H936M24 456H936M140 24V516M260 24V516M380 24V516M500 24V516M620 24V516M740 24V516M860 24V516" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="160" y="130" width="180" height="100" rx="12" fill="#EEF2FF" stroke="#4F46E5" stroke-width="3"/>
+  <polygon points="520,110 600,230 440,230" fill="#FEF3C7" stroke="#D97706" stroke-width="3"/>
+  <circle cx="730" cy="180" r="56" fill="#ECFDF5" stroke="#10B981" stroke-width="3"/>
+  <rect x="240" y="446" width="480" height="48" rx="12" fill="#0F172A"/>
+  <text x="480" y="475" text-anchor="middle" fill="#F8FAFC" font-family="Segoe UI, sans-serif" font-size="13" font-weight="600">Whiteboard Studio — Infinite Canvas, Templates &amp; Educational Tools (Placeholder)</text>
+</svg>

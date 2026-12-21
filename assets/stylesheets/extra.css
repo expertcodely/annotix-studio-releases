@@ -1,0 +1,18 @@
+:root {
+  --md-primary-fg-color: #4f46e5;
+  --md-primary-fg-color--light: #6366f1;
+  --md-primary-fg-color--dark: #4338ca;
+  --md-accent-fg-color: #4f46e5;
+}
+
+.md-typeset img.annotix-placeholder {
+  border-radius: 12px;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+  margin: 1rem 0;
+  max-width: 100%;
+}
+
+[dir="rtl"] .md-typeset .mermaid {
+  direction: ltr;
+}

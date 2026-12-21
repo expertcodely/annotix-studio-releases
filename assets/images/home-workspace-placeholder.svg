@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" fill="none">
+  <rect width="960" height="540" rx="16" fill="#0F172A"/>
+  <rect x="1" y="1" width="958" height="538" rx="15" stroke="#334155" stroke-width="2"/>
+  <rect width="960" height="44" rx="16" fill="#1E293B"/>
+  <circle cx="28" cy="22" r="6" fill="#EF4444"/><circle cx="48" cy="22" r="6" fill="#F59E0B"/><circle cx="68" cy="22" r="6" fill="#10B981"/>
+  <text x="480" y="27" text-anchor="middle" fill="#CBD5E1" font-family="Segoe UI, sans-serif" font-size="14" font-weight="600">Annotix Studio — Home &amp; Workspace Explorer (Placeholder)</text>
+  <rect x="16" y="60" width="220" height="464" rx="12" fill="#1E293B" stroke="#334155"/>
+  <rect x="32" y="80" width="188" height="36" rx="8" fill="#4F46E5"/>
+  <text x="126" y="103" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, sans-serif" font-size="13" font-weight="600">Workspace Tree</text>
+  <rect x="32" y="132" width="188" height="28" rx="6" fill="#334155"/>
+  <rect x="32" y="168" width="160" height="24" rx="6" fill="#273449"/>
+  <rect x="32" y="200" width="175" height="24" rx="6" fill="#273449"/>
+  <rect x="32" y="232" width="150" height="24" rx="6" fill="#273449"/>
+  <rect x="252" y="60" width="692" height="120" rx="12" fill="#1E293B" stroke="#334155"/>
+  <text x="276" y="96" fill="#F8FAFC" font-family="Segoe UI, sans-serif" font-size="18" font-weight="700">Workspace Overview &amp; Quick Actions</text>
+  <rect x="276" y="116" width="140" height="42" rx="8" fill="#4F46E5"/><rect x="432" y="116" width="140" height="42" rx="8" fill="#334155"/><rect x="588" y="116" width="140" height="42" rx="8" fill="#334155"/><rect x="744" y="116" width="140" height="42" rx="8" fill="#334155"/>
+  <rect x="252" y="196" width="692" height="328" rx="12" fill="#1E293B" stroke="#334155"/>
+  <text x="276" y="230" fill="#94A3B8" font-family="Segoe UI, sans-serif" font-size="14" font-weight="600">Recent Activity &amp; Recent Work (Configurable Limit)</text>
+  <rect x="276" y="250" width="644" height="52" rx="8" fill="#0F172A" stroke="#334155"/>
+  <rect x="276" y="314" width="644" height="52" rx="8" fill="#0F172A" stroke="#334155"/>
+  <rect x="276" y="378" width="644" height="52" rx="8" fill="#0F172A" stroke="#334155"/>
+  <rect x="276" y="442" width="644" height="52" rx="8" fill="#0F172A" stroke="#334155"/>
+</svg>
