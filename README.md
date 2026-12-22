@@ -1,3 +1,3 @@
-<img width="475" height="125" alt="annotix-brand" src="https://github.com/user-attachments/assets/1e69f6a8-40e6-4178-95aa-a618392e5ddc" />
+<img width="1280" height="400" alt="wallpaper" src="https://github.com/user-attachments/assets/e5379402-1755-4863-a2f8-12f5e287d5e9" />
 
 # annotix-studio-releases
