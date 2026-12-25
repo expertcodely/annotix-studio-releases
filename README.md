@@ -32,7 +32,12 @@
 
 
 <p align="center">
-  <a href="https://github.com/expertcodely/annotix-studio-releases/releases/latest/download/Annotix_0.1.0_x64-setup.exe"><img alt="Download for Windows" src="https://img.shields.io/badge/Download_for_Windows-FF6A1A?style=for-the-badge&logo=windows11&logoColor=white"></a>
+  <a href="https://github.com/expertcodely/annotix-studio-releases/releases/latest">
+  <img
+    alt="Download for Windows"
+    src="https://img.shields.io/badge/Download_for_Windows-FF6A1A?style=for-the-badge&logo=windows11&logoColor=white"
+  >
+</a>
   <a href="https://expertcodely.github.io/annotix-studio-releases/"><img alt="Documentation Site" src="https://img.shields.io/badge/Documentation-4F46E5?style=for-the-badge&logo=readthedocs&logoColor=white"></a>
   <a href="https://github.com/expertcodely/annotix-studio-releases/releases"><img alt="GitHub Releases" src="https://img.shields.io/badge/All_Releases-232326?style=for-the-badge&logo=github&logoColor=white"></a>
   <br>
