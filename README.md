@@ -19,7 +19,12 @@
 </table>
 
 <p align="center">
-  <a href="https://github.com/expertcodely/annotix-studio-releases/releases/latest"><img alt="Latest version" src="https://img.shields.io/badge/version-0.1.0-4f46e5?label=release&labelColor=232326"></a>
+  <a href="https://github.com/expertcodely/annotix-studio-releases/releases/latest">
+  <img
+    alt="Latest version"
+    src="https://img.shields.io/github/v/release/expertcodely/annotix-studio-releases?display_name=tag&label=release&labelColor=232326"
+  >
+</a>
   <img alt="Windows 10 and 11 x64" src="https://img.shields.io/badge/Windows_10_%2F_11-x64-3d3d44?labelColor=232326">
   <img alt="Tauri 2, Rust and React 19" src="https://img.shields.io/badge/Tauri_2-Rust_%7C_React_19-3d3d44?labelColor=232326">
   <a href="https://expertcodely.github.io/annotix-studio-releases/"><img alt="Documentation" src="https://img.shields.io/badge/Docs-EN_%2F_AR-3d3d44?labelColor=232326"></a>
