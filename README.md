@@ -35,7 +35,10 @@
 </p>
 
 ### Install
-**Windows (NSIS Installer).** [Download Annotix_0.1.0_x64-setup.exe](https://github.com/expertcodely/annotix-studio-releases/releases/latest/download/Annotix_0.1.0_x64-setup.exe) and run it to install Annotix for the current user with Start Menu and Desktop shortcuts. Installed copies check for signed updates automatically from [`expertcodely/annotix-studio-releases`](https://github.com/expertcodely/annotix-studio-releases/releases).
+
+**Windows (NSIS Installer).** Download the latest Windows x64 installer from the [Latest Release](https://github.com/expertcodely/annotix-studio-releases/releases/latest) and run it to install Annotix for the current user with Start Menu and Desktop shortcuts.
+
+Installed copies check for signed updates automatically from [`expertcodely/annotix-studio-releases`](https://github.com/expertcodely/annotix-studio-releases/releases).
 
 #### License &amp; Copyright
 © 2026 **expertcodely**. All rights reserved.
